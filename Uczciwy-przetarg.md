@@ -15,6 +15,6 @@ Przebieg:
 5. Przynosimy plik *oferta.doc* do ofertobiorcy który zapoznaje się z jego treścią i sprawdza czy skrót otrzymanego pliku znajduje się na liście ofert.
 6. Ofertobiorca na podstawie specyfikacji przetargu wybiera najlepszego oferenta.
 
-Taka procedura pozwala uniknąć możliwości składania ofert po nieuczciwym zapoznaniu się z pozostałymi ofertami.
+Taka procedura likwiduje możliwość składania ofert po nieuczciwym zapoznaniu się z pozostałymi ofertami.
 
 Do prawidłowego działania wymaga zobowiązania wszystkich oferentów pod rygorem odpowiedzialności( może nawet karnej) do przekazania ofertobiorcy, w określonym terminie, oryginalnych plików ofert odpowiadających złożonym skrótom. W przeciwnym razie nieuczciwy oferent mógłby bezkarnie unieważniać przetarg lub wygrać go poza regułami przez użycie *ofert słupów*( nieuczciwy oferent składa przez *podmioty słupy* wiele ofert o różnych wartościach a po zamknięciu listy ofert oczekuje na przekazanie plików ofert przez uczciwych oferentów po czym zapoznaje się z nimi i przekazuje ofertobiorcy jedynie tą ze swoich *ofert słupów* która jest dla nieuczciwego oferenta najkorzystniejsza).
