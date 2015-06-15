@@ -6,5 +6,5 @@ Cele:
 * optymalizacja administracji( wyższa jakość i wydajność, mniejszy rozmiar)
 * ograniczenie załatwiania/odwdzięczania się znajomym bezużytecznymi stanowiskami( nieścigana korupcja), preferowanie wysokowydajnych specjalistów i automatyzacji 
 * szerszy dostęp do preferencyjnych kredytów dla przedsiębiorców
-* zaistnienie w świadomości administracji *„drugiej strony medalu” podatków*
+* zaistnienie w świadomości administracji **„drugiej strony medalu” podatków**
 * uruchomienie kanałów informacji i motywacji zwrotnej z zarządzania ze społeczeństwa dla administracji, niezbędne dla skutecznego zarządzania
