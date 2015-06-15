@@ -1,0 +1,1 @@
+Wypracowanie modelu licencjonowania pozwalającego na tworzenie oprogramowania i rozwiązań darmowych/otwartych dla Polaków i płatnych/niedostępnych dla zagranicy, promowanie takiego licencjonowania i skuteczna ochrona międzynarodowa dla produktów objętych taką licencją.
