@@ -7,4 +7,4 @@ Cele:
 * ograniczenie załatwiania/odwdzięczania się znajomym bezużytecznymi stanowiskami( nieścigana korupcja), preferowanie wysokowydajnych specjalistów i automatyzacji 
 * szerszy dostęp do preferencyjnych kredytów dla przedsiębiorców
 * zaistnienie w świadomości administracji *„drugiej strony medalu” podatków*
-* uruchomienie kanałów informacji i motywacji zwrotnej z zarządzania ze społeczeństwa dla administracji, niezbędnych dla skutecznego zarządzania
+* uruchomienie kanałów informacji i motywacji zwrotnej z zarządzania ze społeczeństwa dla administracji, niezbędnych do skutecznego zarządzania
