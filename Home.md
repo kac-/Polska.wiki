@@ -1,1 +1,3 @@
-Welcome to the Polska wiki!
+# Przepisy na Polskę 2.0.
+
+*Na licencji [Creative Commons Attribution 3.0 Unported (CC BY 3.0)](https://creativecommons.org/licenses/by/3.0/).*
