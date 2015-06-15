@@ -8,3 +8,7 @@ Cele:
 * szerszy dostęp do preferencyjnych kredytów dla przedsiębiorców
 * zaistnienie w świadomości administracji *„drugiej strony medalu” podatków*
 * uruchomienie kanałów informacji i motywacji zwrotnej z zarządzania ze społeczeństwa dla administracji, niezbędnych do skutecznego zarządzania
+
+---
+Komentarze:
+* [Andrzej Szlęzak](https://www.facebook.com/AndrzejKazimierzSzlezak/posts/372372829626484?comment_id=373852246145209&reply_comment_id=373869316143502&total_comments=1&comment_tracking={%22tn%22%3A%22R9%22})
