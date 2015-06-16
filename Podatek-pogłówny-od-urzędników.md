@@ -23,7 +23,7 @@ Aby podatek był skuteczny nie może trafić z powrotem do systemu, kredyty dla 
 
 Jest to najpoważniejszy kontrargument. Najprawdopodobniej w pewnej części tak się stanie, dobrze byłoby więc gdyby środki z tego podatku w jakiejś formie służyły tym *realnym podatnikom*. Nie zostanie on jednak przerzucony w całości, nie sądzę by nawet w połowie.
 
-Proszę sobie wyobrazić panią która na rękę bierze 2 tys. zł ale jej utrzymanie na papierze i w świadomości otoczenia kosztuje 11 tys. zł- albo zostanie sama odejdzie( świadomość), zostanie zwolniona( koszt dla zatrudniającej jednostki) albo przejmie obowiązki innych, doszkoli się, zacznie naprawdę używać komputera, załatwiać klientów szybko i z uśmiechem za 5 tys. zł na rękę przy koszcie 15 tys. zł. 
+Proszę sobie wyobrazić panią która na rękę bierze 2 tys. zł ale jej utrzymanie na papierze i w świadomości otoczenia kosztuje 11 tys. zł( 5.5x)- albo zostanie sama odejdzie( świadomość), zostanie zwolniona( koszt dla zatrudniającej jednostki) albo przejmie obowiązki innych, doszkoli się, zacznie naprawdę używać komputera, załatwiać klientów szybko i z uśmiechem za 5 tys. zł na rękę przy koszcie 15 tys. zł( 3x). 
 
 ---
 Komentarze:
