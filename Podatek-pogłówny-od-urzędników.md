@@ -30,7 +30,7 @@ Proszę sobie wyobrazić panią która na rękę bierze 2 tys. zł ale jej utrzy
 Zmniejszenie ilości bez poprawy jakości i wydajności wiązałoby się z ograniczeniem dostępności usług biurokratycznych dla ich konsumentów.
 
 Środki przeciwdziałania: 
-* zmniejszenie popytu poprzez odgórną liberalizację popieraną również oddolnie przez środowiska biurokratyczne które na prawdę nie wyrabiają przez zmniejszenie ilości
+* zmniejszenie popytu poprzez odgórną liberalizację/racjonalizację popieraną również oddolnie przez środowiska biurokratyczne które na prawdę nie wyrabiają przez zmniejszenie ilości
 * zmniejszenie ilości poprawia przejrzystość kompetencji i odpowiedzialności, ułatwia kontrolę odgórną jak i społeczną
 
 ---
