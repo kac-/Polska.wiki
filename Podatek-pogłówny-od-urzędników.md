@@ -33,6 +33,10 @@ Zmniejszenie ilości bez poprawy jakości i wydajności wiązałoby się z ogran
 * zmniejszenie popytu poprzez odgórną liberalizację/racjonalizację popieraną również oddolnie przez środowiska biurokratyczne które na prawdę nie wyrabiają przez zmniejszenie ilości
 * zmniejszenie ilości poprawia przejrzystość kompetencji i odpowiedzialności, ułatwia kontrolę odgórną jak i społeczną
 
+**Po co?**
+
+Aby gminę stanowiło 5 urzędników wyglądających tak ![urzędnik z Google Glass](http://upload.wikimedia.org/wikipedia/commons/a/a8/A_Google_Glass_wearer.jpg).
+
 ---
 Komentarze:
 * [Andrzej Szlęzak](https://www.facebook.com/AndrzejKazimierzSzlezak/posts/372372829626484?comment_id=373852246145209&reply_comment_id=373869316143502&total_comments=1&comment_tracking={%22tn%22%3A%22R9%22})
