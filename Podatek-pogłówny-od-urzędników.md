@@ -12,3 +12,4 @@ Cele:
 ---
 Komentarze:
 * [Andrzej Szlęzak](https://www.facebook.com/AndrzejKazimierzSzlezak/posts/372372829626484?comment_id=373852246145209&reply_comment_id=373869316143502&total_comments=1&comment_tracking={%22tn%22%3A%22R9%22})
+* [Prokapitalizm.pl](https://www.facebook.com/permalink.php?story_fbid=907355659324645&id=176150972445121&comment_id=907575115969366&offset=0&total_comments=1&comment_tracking=%7B%22tn%22%3A%22R%22%7D)
