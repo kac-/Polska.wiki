@@ -25,6 +25,14 @@ Jest to najpoważniejszy kontrargument. Najprawdopodobniej w pewnej części tak
 
 Proszę sobie wyobrazić panią która na rękę bierze 2 tys. zł ale jej utrzymanie na papierze i w świadomości otoczenia kosztuje 11 tys. zł( 5.5x)- albo zostanie sama odejdzie( świadomość), zostanie zwolniona( koszt dla zatrudniającej jednostki) albo przejmie obowiązki innych, doszkoli się, zacznie naprawdę używać komputera, załatwiać klientów szybko i z uśmiechem za 5 tys. zł na rękę przy koszcie 15 tys. zł( 3x). 
 
+**Jakieś zagrożenia?**
+
+Zmniejszenie ilości bez poprawy jakości i wydajności wiązałoby się z ograniczeniem dostępności usług biurokratycznych dla ich konsumentów.
+
+Środki przeciwdziałania: 
+* zmniejszenie popytu poprzez odgórną liberalizację popieraną również oddolnie przez środowiska biurokratyczne które na prawdę nie wyrabiają przez zmniejszenie ilości
+* zmniejszenie ilości poprawia przejrzystość kompetencji i odpowiedzialności, ułatwia kontrolę odgórną jak i społeczną
+
 ---
 Komentarze:
 * [Andrzej Szlęzak](https://www.facebook.com/AndrzejKazimierzSzlezak/posts/372372829626484?comment_id=373852246145209&reply_comment_id=373869316143502&total_comments=1&comment_tracking={%22tn%22%3A%22R9%22})
