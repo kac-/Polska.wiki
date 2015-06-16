@@ -19,7 +19,7 @@ Ponieważ niski i liniowy zostałby po prostu proporcjonalnie przerzucony na wsz
 
 Aby podatek był skuteczny nie może trafić z powrotem do systemu, kredyty dla przedsiębiorców nie są tu żadnym warunkiem koniecznym, pieniądze z podatku równie dobrze mogą być spalane.
 
-**Czy ciężar tego podatku nie zostanie przerzucony na podatników?**
+**Czy ciężar tego podatku nie zostanie przerzucony na realnych podatników?**
 
 Jest to najpoważniejszy kontrargument. Najprawdopodobniej w pewnej części tak się stanie, dobrze byłoby więc gdyby środki z tego podatku w jakiejś formie służyły tym *realnym podatnikom*. Nie zostanie on jednak przerzucony w całości, nie sądzę by nawet w połowie.
 
