@@ -27,7 +27,7 @@ Proszę sobie wyobrazić panią która na rękę bierze 2 tys. zł ale jej utrzy
 
 **Jakieś zagrożenia?**
 
-Zmniejszenie ilości bez poprawy jakości i wydajności wiązałoby się z ograniczeniem dostępności usług biurokratycznych dla ich konsumentów.
+Zmniejszenie ilości( i/lub zwiększenie centralizacji) bez poprawy jakości i wydajności wiązałoby się z ograniczeniem dostępności usług biurokratycznych dla ich konsumentów.
 
 Środki przeciwdziałania: 
 * zmniejszenie popytu poprzez odgórną liberalizację/racjonalizację popieraną również oddolnie przez środowiska biurokratyczne które na prawdę nie wyrabiają przez zmniejszenie ilości
