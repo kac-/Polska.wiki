@@ -32,6 +32,7 @@ Zmniejszenie ilości bez poprawy jakości i wydajności wiązałoby się z ogran
 Środki przeciwdziałania: 
 * zmniejszenie popytu poprzez odgórną liberalizację/racjonalizację popieraną również oddolnie przez środowiska biurokratyczne które na prawdę nie wyrabiają przez zmniejszenie ilości
 * zmniejszenie ilości poprawia przejrzystość kompetencji i odpowiedzialności, ułatwia kontrolę odgórną jak i społeczną
+* obniżenie kwoty podatku, modyfikacja algorytmu wyliczania kwoty
 
 **Po co?**
 
