@@ -9,6 +9,22 @@ Cele:
 * zaistnienie w świadomości administracji *„drugiej strony medalu” podatków*
 * uruchomienie kanałów informacji i motywacji zwrotnej z zarządzania ze społeczeństwa dla administracji, niezbędnych do skutecznego zarządzania
 
+FAQ:
+
+**Dlaczego pogłówny i tak wysoki?**
+
+Ponieważ niski i liniowy zostałby po prostu proporcjonalnie przerzucony na wszystkich pracowników. 
+
+**Dlaczego preferencyjne kredyty dla MiŚ?**
+
+Aby podatek był skuteczny nie może trafić z powrotem do systemu, kredyty dla przedsiębiorców nie są tu żadnym warunkiem koniecznym, pieniądze z podatku równie dobrze mogą być spalane.
+
+**Czy ciężar tego podatku nie zostanie przerzucony na podatników?**
+
+Jest to najpoważniejszy kontrargument. Najprawdopodobniej w pewnej części tak się stanie, dobrze byłoby więc gdyby środki z tego podatku w jakiejś formie służyły tym *realnym podatnikom*. Nie zostanie on jednak przerzucony w całości, nie sądzę by nawet w połowie.
+
+Proszę sobie wyobrazić panią która na rękę bierze 2 tys. zł ale jej utrzymanie na papierze i w świadomości otoczenia kosztuje 11 tys. zł- albo zostanie sama odejdzie( świadomość), zostanie zwolniona( koszt dla zatrudniającej jednostki) albo przejmie obowiązki innych, doszkoli się, zacznie naprawdę używać komputera, załatwiać klientów szybko i z uśmiechem za 5 tys. zł na rękę przy koszcie 15 tys. zł. 
+
 ---
 Komentarze:
 * [Andrzej Szlęzak](https://www.facebook.com/AndrzejKazimierzSzlezak/posts/372372829626484?comment_id=373852246145209&reply_comment_id=373869316143502&total_comments=1&comment_tracking={%22tn%22%3A%22R9%22})
