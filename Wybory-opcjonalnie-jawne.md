@@ -14,7 +14,7 @@ Kandydat gminny może przekazać głosy otrzymane od wyborców jawnych innemu ka
 
 Kandydat gminny który zdecyduje się zachować otrzymane głosy staje się *kandydatem na posła*.
 
-![graf](http://i.imgur.com/uwgEzlS.png)
+![graf](https://raw.githubusercontent.com/kac-/Polska/master/img/opcjonalnie-jawne.png)
 
 Na grafie:
 * wyborcy jawni: w.kiszka, z.wałek, w.zbogo, k.lubicz
