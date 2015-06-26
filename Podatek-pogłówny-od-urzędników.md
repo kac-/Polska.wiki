@@ -36,7 +36,7 @@ Zmniejszenie ilości( i/lub zwiększenie centralizacji) bez poprawy jakości i w
 
 **Po co?**
 
-Aby gminę stanowiło 5 urzędników wyglądających tak ![urzędnik z Google Glass](http://upload.wikimedia.org/wikipedia/commons/a/a8/A_Google_Glass_wearer.jpg).
+Aby gminę stanowiło 5 urzędników wyglądających tak ![urzędnik z Google Glass](https://raw.githubusercontent.com/kac-/Polska/master/img/gglass0.jpg).
 
 ---
 Komentarze:
