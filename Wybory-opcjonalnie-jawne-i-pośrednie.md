@@ -18,8 +18,9 @@ Kandydat gminny który zdecyduje się zachować otrzymane głosy staje się *kan
 
 Na grafie:
 * wyborcy jawni: w.kiszka, z.wałek, w.zbogo, k.lubicz
-* kandydaci gminni: a.wąsik, r.koń, b.nos
+* kandydaci gminni: m.kofka, s.fałka, a.wąsik, r.koń, b.nos
 * kandydaci na posła: b.nos
+* pomarańczowe strzałki: głosy pochodzące z innych gmin
 
 W terminologii obecnego systemu wyborczego kandydat na posła staje się *jednoosobowym komitetem wyborczym*. Liczba mandatów które otrzyma jest proporcjonalna do liczby otrzymanych głosów( do poparcia bezpośredniego i pośredniego[głosy otrzymane od innych kandydatów gminnych]). 
 
