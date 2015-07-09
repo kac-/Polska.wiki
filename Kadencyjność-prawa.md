@@ -17,3 +17,4 @@ Cechy:
 * stałe źródło pożywki politycznej
 * władza nie musi aż tak „wykazywać się” przez tworzenie nowych regulacji, zajęłaby się głównie ochroną lub zwalczaniem starego prawa
 * ilość wszystkich obowiązujących aktów prawnych ograniczona „mocą przerobową” parlamentu na długości kadencji prawa
+* daje posłom możliwość „wycofania się” ze złego prawa bez uszczerbku wizerunkowego
