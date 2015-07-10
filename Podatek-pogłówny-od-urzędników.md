@@ -1,6 +1,8 @@
 ## Podatek pogłówny od każdego urzędnika i specjalisty zatrudnionego przez instytucje publiczne( gminy, powiaty, spółki miejskie, GOPS-y, etc.) zasilający fundusz preferencyjnych kredytów dla małych i średnich przedsiębiorstw.
 
-W wersji roboczej( dla prostoty, zalecanej również dla docelowego rozwiązania) przyjęto wysokość takiego podatku na poziomie **dwóch średnich krajowych**( ew. regionalnych). Docelowo lepsze byłoby ustalanie jego wysokości na podstawie odwrotności efektywności tych instytucji( np. wysokości obciążeń podatkowych w danym rejonie)- robisz lepiej, masz więcej kasy.
+W wersji roboczej( dla prostoty, zalecanej również dla docelowego rozwiązania) przyjęto wysokość takiego podatku na poziomie **dwóch średnich krajowych**( ew. regionalnych). Docelowo lepsze byłoby ustalanie jego wysokości na podstawie odwrotności efektywności tych instytucji( np. wysokości obciążeń podatkowych w danym rejonie)- robisz lepiej, masz więcej kasy. 
+
+Kwotę podatku można jednak ustalić **bez zaawansowanych analiz, algorytmów i symulacji**, wystarczy podwyższać go do poziomu przy którym **szara strefa w administracji** będzie stanowiła 5%! 
 
 Cele:
 * optymalizacja administracji( wyższa jakość i wydajność, mniejszy rozmiar)
