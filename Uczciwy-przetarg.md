@@ -5,7 +5,7 @@ Można naprawić tą sytuację w banalnie prosty sposób tj. przez **zastąpieni
 Przebieg:
 
 1. Tworzymy treść oferty i zapisujemy ją w pliku *oferta.doc*.
-2. Używamy [funkcji skrótu](/kac-/Polska/wiki/Funkcja-skrótu) na pliku *oferta.doc* otrzymując skrót *4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865*.
+2. Używamy [funkcji skrótu](../wiki/Funkcja-skrótu) na pliku *oferta.doc* otrzymując skrót *4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865*.
 3. Składamy skrót *4355a4...* wraz pozostałymi dokumentami( potwierdzenie wpłaty wadium itp.) u ofertobiorcy.
 4. Ofertobiorca zamyka listę ofert i publikuje ją, wygląda ona tak:
     1. 4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865
