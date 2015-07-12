@@ -17,4 +17,4 @@ Ze skrótu *14d302f845aed2799bd38c0f0d92d546f5f8a498828e04eb7417f64656168e19* ni
 
 ====
 Wykorzystanie:
-* [Uczciwy przetarg](../Uczciwy-przetarg)
+* [Uczciwy przetarg](../wiki/Uczciwy-przetarg)
