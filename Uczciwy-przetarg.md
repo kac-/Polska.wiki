@@ -1,6 +1,6 @@
 Obecne procedury przetargowe narażają oferentów na nieuczciwą konkurencję ze strony oferenta mającego dostęp( od jednostki dysponującej ofertami) do treści pozostałych ofert przetargowych lub możliwość manipulacji oferty(np. usunięcia/modyfikacji części oferty).
 
-Można naprawić tą sytuację w banalnie prosty sposób tj. przez **zastąpienie składania oferty składaniem [kryptograficznego skrótu](/kac-/Polska/wiki/Funkcja-skrótu) oferty**.
+Można naprawić tą sytuację w banalnie prosty sposób tj. przez **zastąpienie składania oferty składaniem [kryptograficznego skrótu](../wiki/Funkcja-skrótu) oferty**.
 
 Przebieg:
 
